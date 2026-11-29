@@ -1,0 +1,17 @@
+  13.5 s  first load: qsar-biodeg, 0 added columns, 50 rows (TabPFN v2 always runs)  errors: none
+   9.1 s  added columns 0 -> 10  errors: none
+  12.6 s  added columns 10 -> 30  errors: none
+  19.1 s  training rows 50 -> 200  errors: none
+  18.0 s  table -> sylvine (30 added, 200 rows)  errors: none
+   2.4 s  walkthrough: draw a new table  errors: none
+   2.9 s  walkthrough: 30 columns  errors: none
+   3.4 s  walkthrough: 20 unrelated  errors: none
+   4.1 s  walkthrough: 3 hidden layers, sin in layer 3  errors: none
+   4.4 s  walkthrough: prior A  errors: none
+   1.9 s  walkthrough: prior A, draw a new table  errors: none
+   2.2 s  walkthrough: next step  errors: none
+   2.0 s  walkthrough: click the block Layer 1 sample attention  errors: none
+   2.1 s  walkthrough: click the block Output  errors: none
+   2.4 s  walkthrough: draw new training rows  errors: none
+   1.9 s  walkthrough: inputs normal  errors: none
+   2.1 s  walkthrough: move the star  errors: none
